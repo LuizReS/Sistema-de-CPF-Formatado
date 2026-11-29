@@ -28,10 +28,10 @@ void exibir_menu_principal(void){
             scanf("%255s", buffer);
             int resultado = simular_automato(buffer);
             if (resultado == 1){
-                printf("RESULTADO: CPF VALIDO (ACEITO)\n");
+                printf("\nRESULTADO: CPF VALIDO (ACEITO)\n");
             }
             else{
-                printf("RESULTADO: CPF INVALIDO (REJEITADO)\n");
+                printf("\nRESULTADO: CPF INVALIDO (REJEITADO)\n");
             }
         }
         else if (opcao == 2){
